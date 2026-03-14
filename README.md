@@ -17,6 +17,17 @@ Refer to [LICENCE](./LICENSE.md) file.
 ## Contributing
 Contributions are what make the open source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**. For detailed contributing guidelines, please see [CONTRIBUTING.md](CONTRIBUTING.md)
 
+## Engineering Constitution
+Project governance for specification, planning, and implementation quality is
+defined in [.specify/memory/constitution.md](.specify/memory/constitution.md).
+
+All feature work is expected to comply with these principles:
+- Code quality is non-negotiable.
+- Tests prove behavior changes.
+- User experience stays consistent.
+- Performance requirements are measurable and enforced.
+- Changes remain traceable with safe dependency/version management.
+
 # Model Documentation
 ## 1. Introduction
 The model's primary purpose is twofold:
