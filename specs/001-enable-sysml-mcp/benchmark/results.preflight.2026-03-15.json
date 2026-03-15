@@ -1,0 +1,18 @@
+{
+    "validationId":  "benchmark-preflight-2026-03-15T07:41:16Z",
+    "timestampUtc":  "2026-03-15T07:41:16.0597865Z",
+    "status":  "PASS",
+    "checks":  [
+                   {
+                       "name":  "question_count",
+                       "status":  "PASS",
+                       "detail":  "count=30"
+                   },
+                   {
+                       "name":  "question_ids_unique",
+                       "status":  "PASS",
+                       "detail":  "All question IDs are unique"
+                   }
+               ],
+    "details":  "Benchmark dataset integrity preflight only; scorer/evaluator run is manual."
+}

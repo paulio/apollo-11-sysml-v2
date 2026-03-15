@@ -21,11 +21,11 @@ description: "Task list for Enable SysML MCP Model Interpretation"
 
 **Purpose**: Establish feature documentation structure and local MCP configuration scaffolding.
 
-- [ ] T001 Create benchmark data directory scaffold in specs/001-enable-sysml-mcp/benchmark/.gitkeep
-- [ ] T002 Create validation logs directory scaffold in specs/001-enable-sysml-mcp/validation/.gitkeep
-- [ ] T003 [P] Add local MCP configuration guidance with explicit pinned version field in specs/001-enable-sysml-mcp/quickstart.md
-- [ ] T004 [P] Add SysML MCP enablement and validation section in README.md
-- [ ] T005 Create pinned syster version record template with approver fields in specs/001-enable-sysml-mcp/validation/syster-version-record.template.md
+- [X] T001 Create benchmark data directory scaffold in specs/001-enable-sysml-mcp/benchmark/.gitkeep
+- [X] T002 Create validation logs directory scaffold in specs/001-enable-sysml-mcp/validation/.gitkeep
+- [X] T003 [P] Add local MCP configuration guidance with explicit pinned version field in specs/001-enable-sysml-mcp/quickstart.md
+- [X] T004 [P] Add SysML MCP enablement and validation section in README.md
+- [X] T005 Create pinned syster version record template with approver fields in specs/001-enable-sysml-mcp/validation/syster-version-record.template.md
 
 ---
 
@@ -35,13 +35,13 @@ description: "Task list for Enable SysML MCP Model Interpretation"
 
 **CRITICAL**: No user story work starts until this phase is complete.
 
-- [ ] T006 Create pinned syster dependency policy and upgrade review checklist in specs/001-enable-sysml-mcp/research.md
-- [ ] T007 Define readiness output schema examples in specs/001-enable-sysml-mcp/contracts/mcp-readiness-contract.md
-- [ ] T008 [P] Define common response status vocabulary and evidence requirements in specs/001-enable-sysml-mcp/contracts/model-response-contract.md
-- [ ] T009 [P] Define benchmark suite metadata and scoring fields in specs/001-enable-sysml-mcp/contracts/benchmark-contract.md
-- [ ] T010 Create benchmark question template file with 30-item requirement in specs/001-enable-sysml-mcp/benchmark/questions.template.json
-- [ ] T011 Define validation result template for availability/read checks in specs/001-enable-sysml-mcp/validation/readiness.template.json
-- [ ] T012 Create fail-first contract test checklist for readiness, response, and benchmark schemas in specs/001-enable-sysml-mcp/validation/tests/fail-first-contract-checklist.md
+- [X] T006 Create pinned syster dependency policy and upgrade review checklist in specs/001-enable-sysml-mcp/research.md
+- [X] T007 Define readiness output schema examples in specs/001-enable-sysml-mcp/contracts/mcp-readiness-contract.md
+- [X] T008 [P] Define common response status vocabulary and evidence requirements in specs/001-enable-sysml-mcp/contracts/model-response-contract.md
+- [X] T009 [P] Define benchmark suite metadata and scoring fields in specs/001-enable-sysml-mcp/contracts/benchmark-contract.md
+- [X] T010 Create benchmark question template file with 30-item requirement in specs/001-enable-sysml-mcp/benchmark/questions.template.json
+- [X] T011 Define validation result template for availability/read checks in specs/001-enable-sysml-mcp/validation/readiness.template.json
+- [X] T012 Create fail-first contract test checklist for readiness, response, and benchmark schemas in specs/001-enable-sysml-mcp/validation/tests/fail-first-contract-checklist.md
 
 **Checkpoint**: Shared contracts, schema templates, and policy artifacts are ready.
 
@@ -55,19 +55,19 @@ description: "Task list for Enable SysML MCP Model Interpretation"
 
 ### Tests for User Story 1 (fail-first required)
 
-- [ ] T013 [P] [US1] Create fail-first readiness test cases for mission and technical package reads in specs/001-enable-sysml-mcp/validation/tests/us1-readiness.fail-first.md
-- [ ] T014 [P] [US1] Create fail-first access-boundary test cases for out-of-root and write attempts in specs/001-enable-sysml-mcp/validation/tests/us1-boundary.fail-first.md
+- [X] T013 [P] [US1] Create fail-first readiness test cases for mission and technical package reads in specs/001-enable-sysml-mcp/validation/tests/us1-readiness.fail-first.md
+- [X] T014 [P] [US1] Create fail-first access-boundary test cases for out-of-root and write attempts in specs/001-enable-sysml-mcp/validation/tests/us1-boundary.fail-first.md
 
 ### Implementation for User Story 1
 
-- [ ] T015 [US1] Document exact local-only MCP setup steps and repository-root read-only constraints in specs/001-enable-sysml-mcp/quickstart.md
-- [ ] T016 [P] [US1] Add mission-package readiness validation scenario in specs/001-enable-sysml-mcp/quickstart.md
-- [ ] T017 [P] [US1] Add technical-package readiness validation scenario in specs/001-enable-sysml-mcp/quickstart.md
-- [ ] T018 [US1] Define maintainer runbook for readiness execution and failure triage in specs/001-enable-sysml-mcp/validation/readiness-runbook.md
-- [ ] T019 [US1] Create first executable readiness log specimen aligned to contract in specs/001-enable-sysml-mcp/validation/readiness.sample.json
-- [ ] T020 [US1] Record repository boundary checks and denied-operation examples in specs/001-enable-sysml-mcp/validation/access-boundary.sample.md
-- [ ] T021 [US1] Record exact pinned syster version and maintainer approval outcome in specs/001-enable-sysml-mcp/validation/syster-version-record.v1.md
-- [ ] T022 [US1] Add requirement-to-artifact traceability rows for FR-001, FR-002, FR-008, FR-009, FR-010, FR-013 in specs/001-enable-sysml-mcp/validation/traceability-matrix.md
+- [X] T015 [US1] Document exact local-only MCP setup steps and repository-root read-only constraints in specs/001-enable-sysml-mcp/quickstart.md
+- [X] T016 [P] [US1] Add mission-package readiness validation scenario in specs/001-enable-sysml-mcp/quickstart.md
+- [X] T017 [P] [US1] Add technical-package readiness validation scenario in specs/001-enable-sysml-mcp/quickstart.md
+- [X] T018 [US1] Define maintainer runbook for readiness execution and failure triage in specs/001-enable-sysml-mcp/validation/readiness-runbook.md
+- [X] T019 [US1] Create first executable readiness log specimen aligned to contract in specs/001-enable-sysml-mcp/validation/readiness.sample.json
+- [X] T020 [US1] Record repository boundary checks and denied-operation examples in specs/001-enable-sysml-mcp/validation/access-boundary.sample.md
+- [X] T021 [US1] Record exact pinned syster version and maintainer approval outcome in specs/001-enable-sysml-mcp/validation/syster-version-record.v1.md
+- [X] T022 [US1] Add requirement-to-artifact traceability rows for FR-001, FR-002, FR-008, FR-009, FR-010, FR-013 in specs/001-enable-sysml-mcp/validation/traceability-matrix.md
 
 **Checkpoint**: US1 is independently demonstrable with readiness artifacts and logs.
 
@@ -81,19 +81,19 @@ description: "Task list for Enable SysML MCP Model Interpretation"
 
 ### Tests for User Story 2 (fail-first required)
 
-- [ ] T023 [P] [US2] Create fail-first benchmark scoring checks for correctness and evidence coverage thresholds in specs/001-enable-sysml-mcp/validation/tests/us2-benchmark.fail-first.md
-- [ ] T024 [P] [US2] Create fail-first query coverage checks for functional and logical packages in specs/001-enable-sysml-mcp/validation/tests/us2-package-coverage.fail-first.md
+- [X] T023 [P] [US2] Create fail-first benchmark scoring checks for correctness and evidence coverage thresholds in specs/001-enable-sysml-mcp/validation/tests/us2-benchmark.fail-first.md
+- [X] T024 [P] [US2] Create fail-first query coverage checks for functional and logical packages in specs/001-enable-sysml-mcp/validation/tests/us2-package-coverage.fail-first.md
 
 ### Implementation for User Story 2
 
-- [ ] T025 [US2] Create versioned benchmark dataset with exactly 30 questions in specs/001-enable-sysml-mcp/benchmark/questions.v1.json
-- [ ] T026 [P] [US2] Add expected-answer and rubric guidance for each question in specs/001-enable-sysml-mcp/benchmark/scoring-rubric.v1.md
-- [ ] T027 [P] [US2] Create baseline scoring result template in specs/001-enable-sysml-mcp/benchmark/results.baseline.template.json
-- [ ] T028 [P] [US2] Create post-enablement scoring result template in specs/001-enable-sysml-mcp/benchmark/results.post-enablement.template.json
-- [ ] T029 [US2] Define benchmark execution procedure and repeatability controls in specs/001-enable-sysml-mcp/quickstart.md
-- [ ] T030 [US2] Create benchmark runbook for computing correctness and evidence coverage percentages in specs/001-enable-sysml-mcp/benchmark/benchmark-runbook.md
-- [ ] T031 [US2] Add functional and logical package query validation scenarios in specs/001-enable-sysml-mcp/validation/functional-logical-coverage.sample.md
-- [ ] T032 [US2] Record traceability references for FR-003, FR-004, FR-005, FR-007, FR-011 and SC-002/SC-003 in specs/001-enable-sysml-mcp/validation/traceability-matrix.md
+- [X] T025 [US2] Create versioned benchmark dataset with exactly 30 questions in specs/001-enable-sysml-mcp/benchmark/questions.v1.json
+- [X] T026 [P] [US2] Add expected-answer and rubric guidance for each question in specs/001-enable-sysml-mcp/benchmark/scoring-rubric.v1.md
+- [X] T027 [P] [US2] Create baseline scoring result template in specs/001-enable-sysml-mcp/benchmark/results.baseline.template.json
+- [X] T028 [P] [US2] Create post-enablement scoring result template in specs/001-enable-sysml-mcp/benchmark/results.post-enablement.template.json
+- [X] T029 [US2] Define benchmark execution procedure and repeatability controls in specs/001-enable-sysml-mcp/quickstart.md
+- [X] T030 [US2] Create benchmark runbook for computing correctness and evidence coverage percentages in specs/001-enable-sysml-mcp/benchmark/benchmark-runbook.md
+- [X] T031 [US2] Add functional and logical package query validation scenarios in specs/001-enable-sysml-mcp/validation/functional-logical-coverage.sample.md
+- [X] T032 [US2] Record traceability references for FR-003, FR-004, FR-005, FR-007, FR-011 and SC-002/SC-003 in specs/001-enable-sysml-mcp/validation/traceability-matrix.md
 
 **Checkpoint**: US2 can independently prove measurable accuracy and evidence coverage.
 
@@ -107,17 +107,17 @@ description: "Task list for Enable SysML MCP Model Interpretation"
 
 ### Tests for User Story 3 (fail-first required)
 
-- [ ] T033 [P] [US3] Create fail-first degraded-mode latency checks for 10-second threshold in specs/001-enable-sysml-mcp/validation/tests/us3-latency.fail-first.md
-- [ ] T034 [P] [US3] Create fail-first degraded messaging checks for outage and recovery text in specs/001-enable-sysml-mcp/validation/tests/us3-messaging.fail-first.md
+- [X] T033 [P] [US3] Create fail-first degraded-mode latency checks for 10-second threshold in specs/001-enable-sysml-mcp/validation/tests/us3-latency.fail-first.md
+- [X] T034 [P] [US3] Create fail-first degraded messaging checks for outage and recovery text in specs/001-enable-sysml-mcp/validation/tests/us3-messaging.fail-first.md
 
 ### Implementation for User Story 3
 
-- [ ] T035 [US3] Define degraded-mode response examples with outage reason and recovery action in specs/001-enable-sysml-mcp/contracts/model-response-contract.md
-- [ ] T036 [P] [US3] Create degraded-mode scenario matrix (outage, intermittent timeout, partial read failure) in specs/001-enable-sysml-mcp/validation/degraded-scenarios.md
-- [ ] T037 [P] [US3] Add degraded-mode timing measurement procedure in specs/001-enable-sysml-mcp/quickstart.md
-- [ ] T038 [US3] Create degraded response sample log entries with latency fields in specs/001-enable-sysml-mcp/validation/degraded-latency.sample.json
-- [ ] T039 [US3] Define user-facing degraded messaging consistency checklist in specs/001-enable-sysml-mcp/validation/degraded-ux-checklist.md
-- [ ] T040 [US3] Record traceability references for FR-006, FR-012 and SC-004/SC-005 in specs/001-enable-sysml-mcp/validation/traceability-matrix.md
+- [X] T035 [US3] Define degraded-mode response examples with outage reason and recovery action in specs/001-enable-sysml-mcp/contracts/model-response-contract.md
+- [X] T036 [P] [US3] Create degraded-mode scenario matrix (outage, intermittent timeout, partial read failure) in specs/001-enable-sysml-mcp/validation/degraded-scenarios.md
+- [X] T037 [P] [US3] Add degraded-mode timing measurement procedure in specs/001-enable-sysml-mcp/quickstart.md
+- [X] T038 [US3] Create degraded response sample log entries with latency fields in specs/001-enable-sysml-mcp/validation/degraded-latency.sample.json
+- [X] T039 [US3] Define user-facing degraded messaging consistency checklist in specs/001-enable-sysml-mcp/validation/degraded-ux-checklist.md
+- [X] T040 [US3] Record traceability references for FR-006, FR-012 and SC-004/SC-005 in specs/001-enable-sysml-mcp/validation/traceability-matrix.md
 
 **Checkpoint**: US3 independently validates fallback clarity and degraded latency compliance.
 
@@ -127,10 +127,10 @@ description: "Task list for Enable SysML MCP Model Interpretation"
 
 **Purpose**: Final consistency, quality gates, and release-ready documentation.
 
-- [ ] T041 [P] Consolidate benchmark, readiness, and degraded validation outcomes summary in specs/001-enable-sysml-mcp/validation/validation-summary.md
-- [ ] T042 [P] Cross-check all contracts and quickstart steps for terminology consistency in specs/001-enable-sysml-mcp/contracts/model-response-contract.md
-- [ ] T043 [P] Perform final requirement-to-task-to-artifact audit and update matrix in specs/001-enable-sysml-mcp/validation/traceability-matrix.md
-- [ ] T044 Run full quickstart walkthrough and capture completion evidence in specs/001-enable-sysml-mcp/validation/quickstart-verification.md
+- [X] T041 [P] Consolidate benchmark, readiness, and degraded validation outcomes summary in specs/001-enable-sysml-mcp/validation/validation-summary.md
+- [X] T042 [P] Cross-check all contracts and quickstart steps for terminology consistency in specs/001-enable-sysml-mcp/contracts/model-response-contract.md
+- [X] T043 [P] Perform final requirement-to-task-to-artifact audit and update matrix in specs/001-enable-sysml-mcp/validation/traceability-matrix.md
+- [X] T044 Run full quickstart walkthrough and capture completion evidence in specs/001-enable-sysml-mcp/validation/quickstart-verification.md
 
 ---
 

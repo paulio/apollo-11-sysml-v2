@@ -212,3 +212,18 @@ Apollo/Saturn:
 - [Apollo 11 Mission Documents](https://www.nasa.gov/history/afj/ap11fj/a11-documents.html)
 - [Nasa Mission As-506 Apollo 11 Owners' Workshop Manual (1969 Including Saturn V, Cm-107, Sm-107, Lm-5)](https://archive.org/details/nasamissionas5060000rile)
 - [NASA Saturn V Owners' Workshop Manual: 1967–1973 (Apollo 4 to Apollo 17 & Skylab)](https://www.amazon.de/NASA-Saturn-1967-1973-Apollo-Skylab/dp/0857338285/ref=sr_1_7?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1IDZMV96PHOYP&dib=eyJ2IjoiMSJ9.ZBGK21OMtr-ToowGMq_ziHua6pJYOaCrhCCeOWuXOCt2ikPTXzHdkpBHu1-P6BWoXyPng9-E8Syy3-O-ehcZZBXSdBlHLRYM0EjU-q0Vw6WDuZhjBDQy9k1FP4fvzy36SJsF4gN3APivWTk2WbM3KZc-RQzKPyw8s2XbhsSJ1YtzpSe0Wh8OTW_uZ897crA2KsDljmfQf_E89XO-YZuKwXjXJBmt_cZrSuIxfVPgGSpaZ-2tE6OLTLBSdgXOjKKpDicU1YmsZhjGxNbLJ9X5dGsnQ33OsuVDYCxvsr_xWKo.nw1GZCJG9rQVwpeC7RG5RGMF1vsswLPp46XHcaTAuH8&dib_tag=se&keywords=saturn+v&qid=1752838835&sprefix=saturn+%2Caps%2C114&sr=8-7)
+
+## SysML MCP Enablement and Validation
+This repository includes a feature workflow for local SysML MCP interpretation under `specs/001-enable-sysml-mcp/`.
+
+Core guardrails:
+- `syster` is pinned to an approved fixed version.
+- MCP usage is local-only and read-only.
+- Model reads are bounded to repository-root paths.
+
+Validation artifacts:
+- Readiness contract and sample outputs in `specs/001-enable-sysml-mcp/contracts/` and `specs/001-enable-sysml-mcp/validation/`.
+- 30-question benchmark definitions and scoring artifacts in `specs/001-enable-sysml-mcp/benchmark/`.
+
+Runbook entry point:
+- Follow `specs/001-enable-sysml-mcp/quickstart.md` to execute readiness checks, benchmark comparison, and degraded-mode validation.

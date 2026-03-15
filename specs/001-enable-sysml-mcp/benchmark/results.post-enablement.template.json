@@ -1,0 +1,9 @@
+{
+  "suiteId": "apollo11-sysml-mcp",
+  "version": "v1",
+  "runMode": "POST_ENABLEMENT",
+  "correctnessPct": 0.0,
+  "evidenceCoveragePct": 0.0,
+  "degradedLatencyCompliancePct": 0.0,
+  "notes": "Populate after MCP-enabled run"
+}

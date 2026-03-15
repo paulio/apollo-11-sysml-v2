@@ -9,6 +9,32 @@ Enable local SysML MCP interpretation for this repository with a pinned `syster`
 - Local execution permissions for repository scripts.
 - Maintainer-approved pinned `syster` version selected for this branch.
 
+## MCP Configuration Snippet (Pinned Version Required)
+Use a local MCP configuration that includes an explicit pinned `version` field.
+
+```json
+{
+   "servers": {
+      "sysml": {
+         "type": "stdio",
+         "command": "py",
+         "args": [
+            "-3",
+            "scripts/syster_mcp_server.py",
+            "--repo-root",
+            "D:/apollo-11",
+            "--allowed-path-prefix",
+            "D:/apollo-11",
+            "--pinned-version",
+            "0.0.0"
+         ]
+      }
+   }
+}
+```
+
+Replace `0.0.0` with the approved pinned version. Do not use floating tags or ranges.
+
 ## Step 1: Confirm repository context
 1. Open the repository root in VS Code.
 2. Confirm key model files are present (`Apollo11Model.sysml` and package directories).
@@ -21,6 +47,13 @@ Enable local SysML MCP interpretation for this repository with a pinned `syster`
    - Read-only model operations
 3. Record the pinned version and date in feature notes for upgrade traceability.
 
+### Exact local-only setup checklist
+1. Set `mode=LOCAL_ONLY`.
+2. Set `repoRoot` and `allowedPathPrefix` to this repository root.
+3. Set `operationMode=READ_ONLY`.
+4. Confirm write-like operations are denied (create/update/delete/rename).
+5. Persist the approved version in `validation/syster-version-record.v1.md`.
+
 ## Step 3: Run readiness validation
 1. Execute MCP availability check.
 2. Execute a model-read smoke test against:
@@ -28,6 +61,20 @@ Enable local SysML MCP interpretation for this repository with a pinned `syster`
    - One technical package artifact (from `Technical/`)
 3. Verify validation output includes pass/fail status and diagnostics.
 4. Save validation output as a `ValidationResult` record.
+
+### Mission-package readiness scenario
+- Prompt: "Summarize mission goals from `Purpose/MissionPackage.sysml` and cite artifact evidence."
+- PASS criteria:
+   - `contextMode=FULL_CONTEXT`
+   - Evidence includes `Purpose/MissionPackage.sysml`
+   - At least one mission element name is returned
+
+### Technical-package readiness scenario
+- Prompt: "List core technical components from `Technical/TechnicalComponentsPackage.sysml` with evidence."
+- PASS criteria:
+   - `contextMode=FULL_CONTEXT`
+   - Evidence includes `Technical/TechnicalComponentsPackage.sysml`
+   - At least one technical element name is returned
 
 ## Step 4: Validate response contracts
 1. Issue at least one model question in healthy mode.
@@ -50,7 +97,27 @@ Enable local SysML MCP interpretation for this repository with a pinned `syster`
    - Evidence coverage percentage (target >= 95%)
    - Degraded-mode latency compliance (target >= 95% under 10s)
 
-## Step 6: Document and hand off
+### Benchmark execution and repeatability controls
+1. Use only `benchmark/questions.v1.json` (immutable versioned set).
+2. Use one scoring rubric version per run (`benchmark/scoring-rubric.v1.md`).
+3. Keep runtime settings constant across baseline and post-enablement runs.
+4. Use the same evaluator and same question order.
+5. Record run metadata in results files, including date, evaluator, and version IDs.
+6. Reject runs where question count is not exactly 30.
+
+## Step 6: Degraded-mode timing measurement
+1. Simulate outage scenarios documented in `validation/degraded-scenarios.md`.
+2. Measure latency per response in milliseconds.
+3. Compute compliance as:
+
+$$
+   ext{compliance} = \frac{\text{responses with latency} \le 10000\ \text{ms}}{\text{total degraded responses}}
+$$
+
+4. The target is `>= 0.95`.
+
+## Step 7: Document and hand off
 1. Capture readiness and benchmark outcomes under this feature directory.
 2. Confirm pinned `syster` version, upgrade policy, and rollback approach are documented.
 3. Proceed to task breakdown (`tasks.md`) once all gates pass.
+

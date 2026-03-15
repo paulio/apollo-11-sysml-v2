@@ -1,0 +1,18 @@
+{
+  "servers": {
+    "sysml": {
+      "type": "stdio",
+      "command": "py",
+      "args": [
+        "-3",
+        "scripts/syster_mcp_server.py",
+        "--repo-root",
+        "D:/apollo-11",
+        "--allowed-path-prefix",
+        "D:/apollo-11",
+        "--pinned-version",
+        "0.4.3-alpha"
+      ]
+    }
+  }
+}

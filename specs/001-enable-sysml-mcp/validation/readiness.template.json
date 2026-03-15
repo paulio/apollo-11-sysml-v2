@@ -1,0 +1,24 @@
+{
+  "validationId": "readiness-<timestamp>",
+  "timestampUtc": "<ISO-8601>",
+  "status": "PASS|FAIL",
+  "durationMs": 0,
+  "checks": [
+    {
+      "name": "availability",
+      "status": "PASS|FAIL",
+      "detail": "<detail>"
+    },
+    {
+      "name": "model_read",
+      "status": "PASS|FAIL",
+      "detail": "<detail>"
+    },
+    {
+      "name": "access_boundary",
+      "status": "PASS|FAIL",
+      "detail": "<detail>"
+    }
+  ],
+  "details": "<summary>"
+}

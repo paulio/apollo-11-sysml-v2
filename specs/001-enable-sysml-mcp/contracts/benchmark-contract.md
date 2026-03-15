@@ -21,6 +21,24 @@ Standardize benchmark dataset shape and scoring semantics for pre/post MCP accur
 }
 ```
 
+## Benchmark Suite Metadata
+- `suiteId`: immutable identifier for a benchmark family.
+- `version`: immutable dataset version, for example `v1`.
+- `createdAtUtc`: ISO-8601 timestamp for dataset publication.
+- `owner`: maintainer responsible for suite updates.
+- `questionCount`: must be `30`.
+
+Suggested metadata envelope:
+```json
+{
+  "suiteId": "apollo11-sysml-mcp",
+  "version": "v1",
+  "createdAtUtc": "2026-03-15T00:00:00Z",
+  "owner": "apollo-11 maintainers",
+  "questionCount": 30
+}
+```
+
 ## Result Schema
 ```json
 {
@@ -33,6 +51,13 @@ Standardize benchmark dataset shape and scoring semantics for pre/post MCP accur
   "notes": "string"
 }
 ```
+
+## Scoring Field Definitions
+- `correctnessPct`: fraction of answers marked correct using rubric, in range `[0.0, 1.0]`.
+- `evidenceCoveragePct`: fraction of answers that include required artifact evidence, in range `[0.0, 1.0]`.
+- `degradedLatencyCompliancePct`: fraction of degraded responses returned in <= 10000ms, in range `[0.0, 1.0]`.
+- `runMode`: `BASELINE` or `POST_ENABLEMENT`.
+- `notes`: optional run annotations and anomalies.
 
 ## Rules
 - `questionCount` must be exactly 30.

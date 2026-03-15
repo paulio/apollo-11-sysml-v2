@@ -1,0 +1,23 @@
+{
+    "responseId":  "resp-full-2026-03-15-001",
+    "queryId":  "q-mission-tech-001",
+    "contextMode":  "FULL_CONTEXT",
+    "answerText":  "Mission and technical packages were read successfully; sample elements include \u0027MissionPackage\u0027 and \u0027TechnicalComponentsPackage\u0027.",
+    "evidence":  [
+                     {
+                         "artifactPath":  "Purpose/MissionPackage.sysml",
+                         "packageName":  "Purpose",
+                         "elementName":  "MissionPackage",
+                         "confidence":  0.96
+                     },
+                     {
+                         "artifactPath":  "Technical/TechnicalComponentsPackage.sysml",
+                         "packageName":  "Technical",
+                         "elementName":  "TechnicalComponentsPackage",
+                         "confidence":  0.95
+                     }
+                 ],
+    "degradedReason":  null,
+    "recoveryAction":  null,
+    "latencyMs":  0
+}

@@ -39,3 +39,20 @@
 - Decision: Use scenario-driven readiness/fallback tests plus benchmark correctness scoring and evidence-coverage measurement.
 - Rationale: Meets constitution testing and performance gates without introducing unnecessary runtime infrastructure.
 - Alternatives considered: Benchmark-only validation (rejected because outage and degraded UX behavior would be under-tested).
+
+## Pinned Syster Dependency Policy
+
+### Policy
+- `syster` must be pinned to one exact semantic version.
+- Allowed: `1.2.3`.
+- Not allowed: `^1.2.3`, `~1.2.3`, `latest`, branch tags.
+- Any change to pinned version requires maintainer review and approval before merge.
+
+### Upgrade Review Checklist
+- [ ] Proposed version is exact and immutable.
+- [ ] Changelog reviewed for breaking behavior in model reads.
+- [ ] Readiness checks rerun and recorded as PASS.
+- [ ] Benchmark rerun against the same 30-question suite.
+- [ ] Degraded-mode latency and messaging revalidated.
+- [ ] Rollback version and rollback procedure documented.
+- [ ] Approval captured in `validation/syster-version-record.v1.md`.

@@ -1,0 +1,19 @@
+{
+  "suiteId": "apollo11-sysml-mcp",
+  "version": "v_template",
+  "questionCount": 30,
+  "questions": [
+    {
+      "id": "Q001",
+      "questionText": "<question text>",
+      "expectedAnswer": "<expected answer>",
+      "requiredPackages": ["Purpose", "Function", "Logical", "Technical"],
+      "scoringRubric": "<rubric reference>"
+    }
+  ],
+  "templateRules": {
+    "requiredQuestionCount": 30,
+    "idPattern": "Q001..Q030",
+    "immutableAfterPublish": true
+  }
+}

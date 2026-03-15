@@ -1,0 +1,17 @@
+{
+    "validationId":  "response-contract-2026-03-15T07:40:45Z",
+    "timestampUtc":  "2026-03-15T07:40:45.3895566Z",
+    "status":  "PASS",
+    "checks":  [
+                   {
+                       "name":  "full_context_evidence",
+                       "status":  "PASS",
+                       "detail":  "FULL_CONTEXT response includes required evidence fields"
+                   },
+                   {
+                       "name":  "degraded_requirements",
+                       "status":  "PASS",
+                       "detail":  "DEGRADED responses include reason, recovery, and \u003c=10s latency"
+                   }
+               ]
+}

@@ -1,0 +1,29 @@
+{
+    "suiteId":  "apollo11-sysml-mcp",
+    "version":  "v1",
+    "measuredAtUtc":  "2026-03-15T07:40:45.3696071Z",
+    "samples":  [
+                    {
+                        "scenario":  "outage",
+                        "latencyMs":  115,
+                        "contextMode":  "DEGRADED",
+                        "degradedReason":  "MCP server unavailable",
+                        "recoveryAction":  "Run readiness validation and retry when availability returns PASS"
+                    },
+                    {
+                        "scenario":  "timeout",
+                        "latencyMs":  2215,
+                        "contextMode":  "DEGRADED",
+                        "degradedReason":  "MCP request timeout",
+                        "recoveryAction":  "Retry the request and verify local MCP process health"
+                    },
+                    {
+                        "scenario":  "partial_read_failure",
+                        "latencyMs":  1743,
+                        "contextMode":  "DEGRADED",
+                        "degradedReason":  "Partial read failure for one or more package paths",
+                        "recoveryAction":  "Validate repository path access and rerun readiness checks"
+                    }
+                ],
+    "degradedLatencyCompliancePct":  1
+}
